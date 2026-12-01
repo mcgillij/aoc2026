@@ -58,7 +58,5 @@ actual_input=""
 with open("input") as f:
     actual_input = f.read()
 
-#print(actual_input)
-
 day1(actual_input)
 day1_part2(actual_input)
